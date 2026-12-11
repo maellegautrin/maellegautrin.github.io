@@ -2,23 +2,23 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Activités d'enseignement et d'encadrement.
+description: Teaching and tutoring activities.
 nav: true
 nav_order: 4
 ---
 
-### Année 2026–2027 (Université de Rennes & ENS de Rennes)
+### Academic Year 2026–2027 (University of Rennes & ENS de Rennes)
 
-* **Analyse de complexité expérimentale (L1)** — *Université de Rennes*
-  Travaux dirigés (TD) et travaux pratiques (TP).
-* **CAL (L2)** — *Université de Rennes*
-  Travaux pratiques (TP).
-* **Préparation à l'agrégation d'informatique** — *ENS de Rennes*
-  Interventions et préparation aux épreuves.
+* **Experimental Complexity Analysis (BSc Year 1 / L1)** — *University of Rennes*
+  Tutorials (TD) and lab sessions (TP).
+* **CAL (BSc Year 2 / L2)** — *University of Rennes*
+  Lab sessions (TP).
+* **Agrégation Preparation in Computer Science** — *ENS de Rennes*
+  Lectures and problem-solving sessions for the national teaching examination.
 
 ---
 
-### Expériences antérieures (2022–2025)
+### Previous Experience (2022–2025)
 
-* **Khôlleuse en mathématiques (CPGE PCSI / MPSI)** — *Institution Sainte-Marie d'Antony*
-  Interrogations orales hebdomadaires de mathématiques en classes préparatoires scientifiques (septembre 2022 – mars 2025).
+* **Mathematics Oral Examiner (*Khôlleuse*, CPGE PCSI / MPSI)** — *Institution Sainte-Marie d'Antony*
+  Weekly oral examinations in mathematics for undergraduate preparatory classes (September 2022 – March 2025).
