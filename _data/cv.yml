@@ -1,0 +1,115 @@
+cv:
+  name: Maëlle Gautrin
+  label: PhD Student in Computer Science
+  email:
+  location: Rennes, France
+  image: ""
+  summary: PhD student in Computer Science at IRISA (University of Rennes). Research on formal verification of timed systems, with a focus on stochastic and robust models.
+
+  social_networks:
+    - network: GitHub
+      username: maellegautrin
+
+  address:
+    street: IRISA — Campus de Beaulieu, 263 Avenue du Général Leclerc
+    city: Rennes
+    region: Brittany
+    postalCode: 35042
+    countryCode: FR
+
+  sections:
+    Education:
+      - institution: University of Rennes
+        location: Rennes, France
+        url: https://www.univ-rennes.fr/
+        area: Computer Science
+        studyType: PhD
+        start_date: 2026-09
+        end_date: 2029-08
+        highlights:
+          - PhD at IRISA supervised by Nathalie Bertrand and Julie Parreaux.
+
+      - institution: École normale supérieure de Rennes
+        location: Bruz, France
+        url: https://www.ens-rennes.fr/
+        area: Agrégation in Computer Science (M2 Agrégation Preparation)
+        studyType: Agrégation
+        start_date: 2025-09
+        end_date: 2026-08
+
+      - institution: ENS Paris-Saclay
+        location: Gif-sur-Yvette, France
+        url: https://ens-paris-saclay.fr/
+        area: M2 MPRI (Master Parisien de Recherche en Informatique)
+        studyType: Master's Degree
+        start_date: 2024-09
+        end_date: 2025-08
+
+      - institution: ENS Paris-Saclay
+        location: Gif-sur-Yvette, France
+        area: Civil Servant Trainee (*Élève fonctionnaire stagiaire*)
+        studyType: ENS Diploma
+        start_date: 2022-09
+        end_date: 2026-08
+
+      - institution: Lycée Chateaubriand
+        location: Rennes, France
+        area: Classes Préparatoires aux Grandes Écoles (CPGE) — MPSI / MP*
+        studyType: Undergraduate Preparatory Classes
+        start_date: 2020-09
+        end_date: 2022-06
+
+    Experience:
+      - company: IRISA — Research Institute of Computer Science and Random Systems
+        position: PhD Student in Computer Science
+        location: Rennes, France
+        start_date: 2026-09
+        end_date: Present
+        summary: Formal verification of timed systems, stochastic and robust models.
+
+      - company: IRISA — Research Institute of Computer Science and Random Systems
+        position: Research Intern
+        location: Rennes, France
+        start_date: 2025-03
+        end_date: 2025-08
+        summary: Robustness in one-clock weighted timed games.
+
+      - company: York University
+        position: Research Intern
+        location: North York, Ontario, Canada
+        start_date: 2024-01
+        end_date: 2024-06
+        summary: Supervised by Arash Habibi Lashkari. Vulnerability detection in blockchain smart contracts using deep learning.
+
+      - company: Institution Sainte-Marie d'Antony
+        position: Mathematics Oral Examiner (*Khôlleuse*, CPGE PCSI/MPSI)
+        location: Antony, France
+        start_date: 2022-09
+        end_date: 2025-03
+        summary: Weekly oral examinations in mathematics for undergraduate preparatory classes.
+
+    Publications:
+      - title: Reaching as Cheap as Possible in 1-Clock Robust Weighted Timed Games
+        authors:
+          - Nathalie Bertrand
+          - Maëlle Gautrin
+          - Julie Parreaux
+        publisher: 37th International Conference on Concurrency Theory (CONCUR 2026), LIPIcs vol. 391
+        releaseDate: 2026
+        url: https://doi.org/10.4230/LIPIcs.CONCUR.2026.19
+
+      - title: A deep learning-based vulnerability detection in blockchain smart contracts using masked attention and control flow graph analysis
+        authors:
+          - Maëlle Gautrin
+          - Arash Habibi Lashkari
+          - Sepideh HajiHosseinKhani
+        publisher: International Journal of Information Security, 24(6):240
+        releaseDate: 2025
+        url: https://doi.org/10.1007/s10207-025-01156-3
+
+    Languages:
+      - name: French
+        summary: Native speaker
+
+      - name: English
+        summary: Fluent
