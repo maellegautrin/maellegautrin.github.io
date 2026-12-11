@@ -3,7 +3,7 @@
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
 
 # cv_pdf: /assets/pdf/example_pdf.pdf # décommentez et remplacez le nom quand vous aurez déposé votre CV PDF dans assets/pdf/
-email: # votre adresse email (ex. maelle.gautrin@irisa.fr)
+email: maelle.gautrin@irisa.fr # votre adresse email (ex. maelle.gautrin@irisa.fr)
 github_username: maellegautrin
 linkedin_username: # la fin de l'URL de votre profil LinkedIn (après /in/)
 # hal_id: # votre identifiant HAL (ex. maelle-gautrin)
