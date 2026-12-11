@@ -7,11 +7,7 @@ subtitle: Doctorante en informatique · <a href="https://www.irisa.fr/">IRISA</a
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: true
-  more_info: >
-    <p>IRISA — Campus de Beaulieu</p>
-    <p>263 Avenue du Général Leclerc</p>
-    <p>35042 Rennes, France</p>
+  image_circular: false
 
 news: false
 selected_papers: false
