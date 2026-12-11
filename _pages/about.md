@@ -18,6 +18,6 @@ selected_papers: false
 social: true
 ---
 
-Je suis doctorante en informatique à l'**IRISA** et à l'**Université de Rennes** depuis septembre 2026. Ma thèse porte sur la **vérification formelle des systèmes temporisés**, avec un intérêt pour les **modèles stochastiques et robustes**.
+Je suis doctorante en informatique à l'**Université de Rennes** (au sein de l'**IRISA**) depuis septembre 2026, sous la direction de [Nathalie Bertrand](https://people.rennes.inria.fr/Nathalie.Bertrand/) et [Julie Parreaux](https://julieparreaux.github.io/). Ma thèse porte sur la **vérification formelle des systèmes temporisés**, avec un intérêt particulier pour les **modèles stochastiques et robustes**.
 
-Ancienne élève de l'**ENS Paris-Saclay** (M2 MPRI en 2025) et de l'**ENS de Rennes**, j'ai auparavant travaillé en stage à l'IRISA sur la robustesse des jeux temporisés et pondérés à une horloge, ainsi qu'à l'**Université York** (Canada) sur la détection de vulnérabilités dans les *smart contracts*.
+Diplômée de l'**ENS Paris-Saclay** où j'ai obtenu le **Master Parisien de Recherche en Informatique (MPRI)** en 2025, j'ai ensuite suivi la préparation à l'agrégation à l'**ENS de Rennes** et obtenu l'**agrégation d'informatique** en 2026.
